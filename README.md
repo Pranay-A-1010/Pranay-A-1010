@@ -1,4 +1,3 @@
-## Hi there 👋
 # Hi there! 👋 I'm the Founder of Codicle
 
 I'm an **11-year-old coder, builder, and writer** from Kolkata, India 🇮🇳. I love building multi-page websites, interactive Scratch games, and teaching beginners how to code from scratch!
@@ -7,7 +6,7 @@ I'm an **11-year-old coder, builder, and writer** from Kolkata, India 🇮🇳. 
 
 ### 🚀 Featured Projects & Startup
 
-* **[Codicle — Beginner Coding Academy](http://codicle.mystrikingly.com)**  
+* **[Codicle — Beginner Coding Academy](https://codicle.mystrikingly.com)**  
   *Where Beginners Become Builders.* Fun, interactive 1-on-1 HTML and Scratch classes for kids.
 * **[FIFA 26: The Unofficial Information Site](https://helpful-conkies-30d53b.netlify.app/)**  
   A multi-page HTML website I built from scratch featuring national team pages, embedded videos, and custom navigation.
@@ -22,7 +21,7 @@ I'm an **11-year-old coder, builder, and writer** from Kolkata, India 🇮🇳. 
 ---
 
 ### 📫 Connect With Codicle
-* **Book a Free Trial Class:** [https://mystrikingly.com](http://codicle.mystrikingly.com)
+* **Book a Free Trial Class:** [https://codicle.mystrikingly.com](https://codicle.mystrikingly.com)
 * *(Account and class inquiries managed & supervised by a parent)*
 
 <!--
