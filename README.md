@@ -9,7 +9,7 @@ I'm an **11-year-old coder, builder, and writer** from Kolkata, India 🇮🇳. 
 
 * **[Codicle — Beginner Coding Academy](http://codicle.mystrikingly.com)**  
   *Where Beginners Become Builders.* Fun, interactive 1-on-1 HTML and Scratch classes for kids.
-* **[FIFA 26: The Unofficial Information Site]([https://netlify.app](https://helpful-conkies-30d53b.netlify.app/))**  
+* **[FIFA 26: The Unofficial Information Site]((https://helpful-conkies-30d53b.netlify.app/))**  
   A multi-page HTML website I built from scratch featuring national team pages, embedded videos, and custom navigation.
 
 ---
