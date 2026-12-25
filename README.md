@@ -17,12 +17,12 @@ I'm an **11-year-old coder, builder, and writer** from Kolkata, India 🇮🇳. 
 ### 🏆 Achievements & Skills
 
 * **Bronze Award Winner** — *Queen's Commonwealth Essay Competition*
-* **Languages & Tools:** HTML5, CSS, Scratch, Netlify, GitHub
+* **Languages & Tools:** HTML, Scratch
 
 ---
 
 ### 📫 Connect With Codicle
-* **Book a Free Trial Class:** [https://mystrikingly.com](http://mystrikingly.com)
+* **Book a Free Trial Class:** [https://mystrikingly.com](http://codicle.mystrikingly.com)
 * *(Account and class inquiries managed & supervised by a parent)*
 
 <!--
